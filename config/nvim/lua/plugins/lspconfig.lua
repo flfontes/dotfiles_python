@@ -183,7 +183,7 @@ return {
       -- ts_ls = {},
       --
       -- basedpyright = {},
-      bashls = {},
+      -- bashls = {},
       lua_ls = {
         -- cmd = { ... },
         -- filetypes = { ... },
@@ -199,9 +199,10 @@ return {
         --},
       },
       -- marksman = {},
-      r_language_server = {},
+      -- r_language_server = {},
       -- ruff = {},
       rust_analyzer = {},
+      ty = {},
     }
 
     -- Ensure the servers and tools above are installed
@@ -222,6 +223,8 @@ return {
       --'black', -- Used to format Python code
       ----'isort', -- Used to format Python code
       "stylua", -- Used to format Lua code
+      "rust_analyzer", -- LSP for Rust
+      "ty", -- LSP for Python
     })
     require("mason-tool-installer").setup({ ensure_installed = ensure_installed })
 
