@@ -11,7 +11,7 @@ from .zoxide_install import install_zoxide
 
 
 def install_applications(package_manager_function: Callable[[], str]) -> None:
-    print('Applications installation started...')
+    print("Applications installation started...")
 
     install_system_tools(package_manager_function)
 
